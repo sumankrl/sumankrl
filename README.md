@@ -10,10 +10,6 @@
 - 🛠️ Tools: Eclipse, IntelliJ IDEA, VS Code, Git, GitHub and Postman.
 - 🎯 Aspiring to grow as a Software Development Engineer.
 
-### 🧑‍💻 Languages and Tools
-
-Java | Spring Boot | Hibernate | Microservices | MySQL | Redis | Kafka | Git | GitHub | Postman
-
 ## 🛠️ Languages and Tools
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
